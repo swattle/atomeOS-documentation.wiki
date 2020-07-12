@@ -1,6 +1,6 @@
 # atomeOS vs Android
 
-| Parameters | Android-x86 |atomeOS |
+| Parameters | Android-x86 | atomeOS |
 | --- | --- | --- |
 | **Based on** | Android Open Source Project | Debian |
 | **Default Desktop Environment** | Android | LXQt with various editions as well |
@@ -13,4 +13,4 @@
 | **UI for Smaller Screens** | Good | Good |
 | **Usage with Old Computers** | Difficult to tell as it supports few devices | Easily configurable |
 
-_atomeOS_ is part of the Ubuntu family and enjoys a good amount of support and information. It also provides long term support and is stable. Lubuntu is more flexible than Android-x86. Android-x86 provides a good interface for working with android applications. atomeOS has a large number of applications for different needs.
+_atomeOS_ is part of the Ubuntu family and enjoys a good amount of support and information. It also provides long term support and is stable. _atomeOS_ is more flexible than Android-x86. Android-x86 provides a good interface for working with android applications. _atomeOS_ has a large number of applications for different needs.
