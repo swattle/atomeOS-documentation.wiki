@@ -4,7 +4,7 @@ atomeOS is inspired by macOS design. They both share similar user-interface.
 
 ## atomeOS Hardware Requirements vs macOS Hardware Requirements
 
-| Requirements | OS X Lion or newer | _atomeOS_ (Current) |
+| Requirements | OS X Lion or newer | atomeOS (Current) |
 | --- | --- | --- |
 | **Processor** | Intel Core 2 Duo or newer | Intel Pentium or AMD K8 |
 | **RAM** | 2 GB | 512 MB (Recommended 1 GB) |
@@ -12,7 +12,7 @@ atomeOS is inspired by macOS design. They both share similar user-interface.
 
 ## atomeOS and macOS Feature and Cost Comparison
 
-| Comparision | macOS | _atomeOS_ |
+| Comparision | macOS | atomeOS |
 | --- | --- | --- |
 | **Pricing** | Expensive - OSX is tied to Apple hardware and Apple hardware tends to be expensive. | Not very expensive - Can work on almost any machine and cheapest commercially available hardware |
 | **File Manager** | macOS file manager | Pcmanfm - An extremely light and fast manager is used |
