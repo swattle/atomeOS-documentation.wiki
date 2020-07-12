@@ -1,6 +1,6 @@
 # atomeOS vs Windows
 
-## atomeOS Hardware Requirements vs Windows Hardware 
+## atomeOS Hardware Requirements vs Windows Hardware Requirements
 
 | Requirements | Windows 32-bit | Windows 64-bit | _atomeOS_ (Current) |
 | --- | --- | --- | --- |
@@ -44,4 +44,4 @@ What pre-installed applications come with _atomeOS_ and how do they compare to W
 ***
 
 ###### *
-For Internet services like Facebook, Youtube, and Google Docs about 1 GB RAM are needed. For local programs like Libre Office and simple browsing habits 512 MB RAM are usually sufficient.
+For Internet services like Facebook, Youtube, and Google Docs about 1 GB RAM is needed. For local programs like Libre Office and simple browsing habits, 512 MB RAM is usually sufficient.
