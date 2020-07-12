@@ -1,8 +1,11 @@
 # Welcome to the Official atomeOS Documentation
 
+This documentation has been subsequently modified from Ubuntu's and Debian's documentation to fit for the purpose. 
+```
 Copyright © 2004 – 2018 the Debian Installer team.
 
-Copyright © 2020 Swattle Inc. All rights reserved.
+Copyright © 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2015, 2018 Canonical Ltd.
+```
 
 This manual is free software; you may redistribute it and/or modify it under the terms of the GNU General Public License. Please refer to the license in [Appendix E, GNU General Public License](https://github.com/swattle/atomeOS-documentation/wiki/Appendix-E.-GNU-General-Public-License#appendix-e-gnu-general-public-license).
 
