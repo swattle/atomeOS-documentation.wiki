@@ -4,7 +4,7 @@
 
 | Requirements | Windows 32-bit | Windows 64-bit | atomeOS (Current) |
 | --- | --- | --- | --- |
-| **Processor** | 1 GHz | 2 GHz | 1 GHz, 32 or 64 bit |
+| **Processor** | 1 GHz | 2 GHz | 1 GHz, 64 bit |
 | **RAM** | 1 GB | at least 2 GB | 512 MB (running), 1GB (recommended[*](#*)) |
 | **Hard Drive** | 16 GB | 20 GB | 6 GB |
 | **Graphics Card** | Graphics card with DirectX 9 and WDDM 1.0 controler support | Graphics card with DirectX 9 and WDDM 1.0 controler support | no fancy graphics |
