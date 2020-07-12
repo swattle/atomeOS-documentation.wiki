@@ -2,7 +2,7 @@
 
 ## atomeOS Hardware Requirements vs Windows Hardware Requirements
 
-| Requirements | Windows 32-bit | Windows 64-bit | _atomeOS_ (Current) |
+| Requirements | Windows 32-bit | Windows 64-bit | atomeOS (Current) |
 | --- | --- | --- | --- |
 | **Processor** | 1 GHz | 2 GHz | 1 GHz, 32 or 64 bit |
 | **RAM** | 1 GB | at least 2 GB | 512 MB (running), 1GB (recommended[*](#*)) |
