@@ -1,13 +1,13 @@
-# atomeOS vs Ubuntu
+# atomeOS vs Ubuntu vs Lubuntu
 
-| | Ubuntu | _atomeOS_ |
-| --- | --- | --- |
-| Based On | Debian Stable | Debian |
-| Default Desktop Environment | Unity(various editons with MATE, Xfce, LXDE and other) | LXQt with various editions as well |
-| Init-System | Systemd	| Systemd |
-| Official Supported Architectures | i386, amd64 | amd64, i686 |
-| Package manager | dpkg | dpkg |
-| Release Schedule | 2 Year LTS / 6 Month Releases | 5 Year LTS / 1 Year Releases |
+| | Ubuntu | Lubuntu| _atomeOS_ | 
+| --- | --- | --- | --- |
+| **Based On** | Debian Stable | Debian | Debian |
+| **Default Desktop Environment** | Unity(various editons with MATE, Xfce, LXDE and other) | LXDE | LXQt with various editions as well |
+| **Init-System** | Systemd | Systemd | Systemd |
+| **Official Supported Architectures** | i386, amd64 | amd64, i686 | i686, amd64 |
+| **Package manager** | dpkg | dpkg | dpkg |
+| **Release Schedule** | 2 Year LTS / 6 Month Releases | 2 Year LTS / 6 Month Releases | 5 Year LTS / 1 Year Releases |
 
 Both _atomeOS_ and Ubuntu share Two Major Important Things:
 
