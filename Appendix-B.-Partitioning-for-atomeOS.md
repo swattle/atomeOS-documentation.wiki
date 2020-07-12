@@ -1,4 +1,4 @@
-# Appendix C. Partitioning for atomeOS
+# Appendix B. Partitioning for atomeOS
 
 ## B.1. Deciding on atomeOS Partitions and Sizes
 
