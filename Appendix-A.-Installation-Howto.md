@@ -22,8 +22,8 @@ There are other, more flexible ways to set up a memory stick to use the _atomeOS
 
 Some BIOSes can boot USB storage directly, and some cannot. You may need to configure your BIOS to boot from a “removable drive” or even a “USB-ZIP” to get it to boot from the USB device.
 
-A.1.3. Booting from network
+### A.1.3. Booting from network
 
-It's also possible to boot the Ubuntu installer completely from the net. The various methods to netboot depend on your architecture and netboot setup. The files in **netboot/** can be used to netboot the Ubuntu installer.
+It's also possible to boot the _atomeOS_ installer completely from the net. The various methods to netboot depend on your architecture and netboot setup. The files in **netboot/** can be used to netboot the _atomeOS_ installer.
 
 The easiest thing to set up is probably PXE netbooting. Untar the file **netboot/pxeboot.tar.gz** into **/srv/tftp** or wherever is appropriate for your tftp server. Set up your DHCP server to pass filename **pxelinux.0** to clients, and with luck, everything will just work.
