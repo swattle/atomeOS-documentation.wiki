@@ -3,7 +3,7 @@
 | | Ubuntu | Lubuntu| atomeOS | 
 | --- | --- | --- | --- |
 | **Based On** | Debian Stable | Debian | Debian |
-| **Default Desktop Environment** | Unity(various editons with MATE, Xfce, LXDE and other) | LXDE | LXQt with various editions as well |
+| **Default Desktop Environment** | Unity (various editons with MATE, Xfce, LXDE and other) | LXDE | LXQt with various editions as well |
 | **Init-System** | Systemd | Systemd | Systemd |
 | **Official Supported Architectures** | i386, amd64 | amd64, i686 | i686, amd64 |
 | **Package manager** | dpkg | dpkg | dpkg |
