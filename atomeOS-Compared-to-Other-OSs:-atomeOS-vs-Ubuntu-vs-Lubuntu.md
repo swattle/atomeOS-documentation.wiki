@@ -1,6 +1,6 @@
 # atomeOS vs Ubuntu vs Lubuntu
 
-| | Ubuntu | Lubuntu| _atomeOS_ | 
+| | Ubuntu | Lubuntu| atomeOS | 
 | --- | --- | --- | --- |
 | **Based On** | Debian Stable | Debian | Debian |
 | **Default Desktop Environment** | Unity(various editons with MATE, Xfce, LXDE and other) | LXDE | LXQt with various editions as well |
