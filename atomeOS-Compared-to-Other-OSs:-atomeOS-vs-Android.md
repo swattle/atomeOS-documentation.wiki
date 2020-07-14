@@ -5,7 +5,7 @@
 | **Based on** | Android Open Source Project | Debian |
 | **Default Desktop Environment** | Android | LXQt with various editions as well |
 | **Init-System** | Android init | Systemd  |
-| **Official Supported Architectures** | amd64, i686 | amd64/x86_64 |
+| **Official Supported Architectures** | amd64, i686 | amd64 (x86_64) |
 | **Package Manager** | Package Manage | dpkg |
 | **Release Schedule** | Not available | 5 Year LTS / 1 Year Releases |
 | **Number of Supported Devices** | Low | High |
