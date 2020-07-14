@@ -6,7 +6,7 @@ atomeOS is inspired by macOS design. They both share similar user-interface.
 
 | Requirements | OS X Lion or newer | atomeOS (Current) |
 | --- | --- | --- |
-| **Processor** | Intel Core 2 Duo or newer | Intel 64 or AMD K8 |
+| **Processor** | Intel Core 2 Duo or newer | Intel Pentium (64-bit) or AMD K8 |
 | **RAM** | 2 GB | 512 MB (1 GB recommended[*](#*)) |
 | **Hard Drive** | 7 GB of available disk space	| 6 GB of hard disk space |
 
